@@ -1,0 +1,28 @@
+name: .NET Build and Test
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+  
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v6
+
+      - name: Set up .NET 10
+        uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: "10.0.x"
+
+      - name: Restore dependencies
+        run: dotnet restore CiCdUnitTest.slnx
+
+      - name: Build solution
+        run: dotnet build CiCdUnitTest.slnx --configuration Release --no-restore
+
+      - name: Run tests
+        run: dotnet test CiCdUnitTest.slnx --configuration Release --no-build
