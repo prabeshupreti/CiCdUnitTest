@@ -17,12 +17,6 @@ jobs:
         uses: actions/setup-dotnet@v6
         with:
           dotnet-version: "10.0.x"
-
-      - name: Restore dependencies
-        run: dotnet restore CiCdUnitTest.slnx
-
-      - name: Build solution
-        run: dotnet build CiCdUnitTest.slnx --configuration Release --no-restore
-
+          
       - name: Run tests
-        run: dotnet test CiCdUnitTest.slnx --configuration Release --no-build
+        run: dotnet test
