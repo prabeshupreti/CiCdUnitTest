@@ -1,0 +1,16 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Calculator/Calculator.csproj" />
+    <Project Path="src/SchoolManagement/SchoolManagement.csproj" />
+    <Project Path="src/ShoppingCart/ShoppingCart.csproj" />
+    <Project Path="src/BankAccount/BankAccount.csproj" />
+    <Project Path="src/InventoryManagement/InventoryManagement.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Calculator.Tests/Calculator.Tests.csproj" />
+    <Project Path="tests/SchoolManagement.Tests/SchoolManagement.Tests.csproj" />
+    <Project Path="tests/ShoppingCart.Tests/ShoppingCart.Tests.csproj" />
+    <Project Path="tests/BankAccount.Tests/BankAccount.Tests.csproj" />
+    <Project Path="tests/InventoryManagement.Tests/InventoryManagement.Tests.csproj" />
+  </Folder>
+</Solution>
